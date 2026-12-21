@@ -100,7 +100,7 @@ dependencies {
         }
     }
 
-    implementation "androidx.activity:activity-compose:1.13.0"
+    implementation "androidx.activity:activity-compose:1.13.1"
     implementation "androidx.appcompat:appcompat:1.8.0"
     implementation "androidx.tracing:tracing:2.0.5"
 
