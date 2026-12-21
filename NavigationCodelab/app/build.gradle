@@ -82,7 +82,7 @@ dependencies {
     androidTestImplementation(composeBom)
 
     implementation "androidx.appcompat:appcompat:1.8.0"
-    implementation "androidx.core:core-ktx:1.19.1"
+    implementation "androidx.core:core-ktx:1.20.0"
     implementation "com.google.android.material:material:1.14.0"
 
     // Compose
@@ -91,7 +91,7 @@ dependencies {
     implementation "androidx.compose.foundation:foundation"
     implementation "androidx.compose.material:material"
     implementation "androidx.compose.material:material-icons-extended"
-    implementation "androidx.activity:activity-compose:1.13.0"
+    implementation "androidx.activity:activity-compose:1.13.1"
     debugImplementation "androidx.compose.ui:ui-tooling"
 
     // Testing dependencies
